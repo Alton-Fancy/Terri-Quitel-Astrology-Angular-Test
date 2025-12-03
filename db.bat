@@ -1,0 +1,1 @@
+mongod --dbpath=E:\work\Angular-assessment\database
